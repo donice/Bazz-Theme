@@ -1,0 +1,21 @@
+{
+  "name": "bazz-theme",
+  "displayName": "Bazz Theme",
+  "description": "Bazz Theme for Visual Studio Code",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.109.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Bazz Theme",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Bazz Theme-color-theme.json"
+      }
+    ]
+  }
+}
